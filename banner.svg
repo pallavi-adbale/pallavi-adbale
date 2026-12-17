@@ -1,0 +1,11 @@
+<svg width="900" height="200" viewBox="0 0 900 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="900" height="200" rx="100" ry="100" fill="#FF9900" />
+  <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle"
+        fill="#FFFFFF" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="48" font-weight="800">
+    Pallavi Adbale
+  </text>
+  <text x="50%" y="70%" dominant-baseline="middle" text-anchor="middle"
+        fill="#FFFFFF" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="20" font-weight="600">
+    Cloud / DevOps Engineer
+  </text>
+</svg>
