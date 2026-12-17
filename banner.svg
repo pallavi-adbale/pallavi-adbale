@@ -1,11 +1,18 @@
 <svg width="900" height="200" viewBox="0 0 900 200" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="0" width="900" height="200" rx="100" ry="100" fill="#FF9900" />
-  <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle"
-        fill="#FFFFFF" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="48" font-weight="800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#FF9900" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="896" height="196" rx="28" ry="28" fill="url(#bg)" stroke="#FF9900" stroke-opacity="0.35" stroke-width="2" />
+  <text x="50%" y="44%" dominant-baseline="middle" text-anchor="middle"
+        fill="#FFFFFF" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="46" font-weight="800">
     Pallavi Adbale
   </text>
-  <text x="50%" y="70%" dominant-baseline="middle" text-anchor="middle"
-        fill="#FFFFFF" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="20" font-weight="600">
-    Cloud / DevOps Engineer
+  <text x="50%" y="68%" dominant-baseline="middle" text-anchor="middle"
+        fill="#FDE68A" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="21" font-weight="600">
+    Cloud &amp; DevOps Engineer
   </text>
 </svg>
