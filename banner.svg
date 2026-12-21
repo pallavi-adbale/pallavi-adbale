@@ -1,18 +1,128 @@
-<svg width="900" height="200" viewBox="0 0 900 200" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="55%" stop-color="#1E293B" />
-      <stop offset="100%" stop-color="#FF9900" />
+    <linearGradient id="bg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#030b1c"/>
+      <stop offset="52%" stop-color="#0b2459"/>
+      <stop offset="100%" stop-color="#0d9488"/>
     </linearGradient>
+
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="pipeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+
+    <filter id="neon" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <path id="track" d="M 650 162 L 1108 162"/>
   </defs>
-  <rect x="2" y="2" width="896" height="196" rx="28" ry="28" fill="url(#bg)" stroke="#FF9900" stroke-opacity="0.35" stroke-width="2" />
-  <text x="50%" y="44%" dominant-baseline="middle" text-anchor="middle"
-        fill="#FFFFFF" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="46" font-weight="800">
-    Pallavi Adbale
-  </text>
-  <text x="50%" y="68%" dominant-baseline="middle" text-anchor="middle"
-        fill="#FDE68A" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="21" font-weight="600">
-    Cloud &amp; DevOps Engineer
-  </text>
+
+  <!-- Background + subtle tech grid -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated soft glowing orbs -->
+  <circle cx="960" cy="80" r="190" fill="url(#glow1)">
+    <animate attributeName="cx" values="940;1000;940" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="70;115;70" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="720" cy="270" r="170" fill="url(#glow2)">
+    <animate attributeName="cx" values="700;760;700" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Top Pill Badge -->
+  <rect x="56" y="48" width="308" height="32" rx="16" fill="#2dd4bf" fill-opacity="0.14" stroke="#5eead4" stroke-opacity="0.7" stroke-width="1.2"/>
+  <circle cx="76" cy="64" r="4" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="90" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#99f6e4" letter-spacing="1.1">CLOUD &amp; DEVOPS • IMMEDIATE JOINER</text>
+
+  <!-- Name & Tagline -->
+  <text x="56" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Pallavi Adbale</text>
+  <text x="56" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">Automate. Deploy. Monitor. Scale.</text>
+
+  <!-- Teal accent bar -->
+  <rect x="56" y="198" width="64" height="4" rx="2" fill="#2dd4bf"/>
+
+  <!-- Terminal line with blinking cursor -->
+  <text x="56" y="252" font-family="Consolas, monospace" font-size="13.5" fill="#5eead4">&gt;_</text>
+  <text x="80" y="252" font-family="Consolas, monospace" font-size="13.5" fill="#e2e8f0">AWS Cloud  •  Docker  •  Kubernetes  •  Terraform  •  Jenkins  •  CI/CD  •  Grafana  •  Prometheus</text>
+  <rect x="896" y="239" width="8" height="16" fill="#5eead4">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right side: Animated CI/CD Pipeline -->
+  <text x="610" y="114" font-family="Consolas, monospace" font-size="11" fill="#94a3b8" letter-spacing="1.6">LIVE CI/CD PIPELINE</text>
+
+  <!-- Connecting line -->
+  <line x1="650" y1="162" x2="1108" y2="162" stroke="url(#pipeLine)" stroke-width="2.5" stroke-opacity="0.4"/>
+  <line x1="650" y1="162" x2="1108" y2="162" stroke="#5eead4" stroke-width="2" stroke-dasharray="8 8" stroke-opacity="0.6">
+    <animate attributeName="stroke-dashoffset" from="32" to="0" dur="1.6s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Pipeline Nodes -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <!-- CODE -->
+    <rect x="610" y="142" width="80" height="40" rx="10" fill="#0f172a" fill-opacity="0.88" stroke="#38bdf8" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="1;0.45;0.45;0.45;0.45;1" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="650" y="166" fill="#e0f2fe">CODE</text>
+
+    <!-- BUILD -->
+    <rect x="720" y="142" width="80" height="40" rx="10" fill="#0f172a" fill-opacity="0.88" stroke="#2dd4bf" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45;0.45;0.45;0.45" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="760" y="166" fill="#ccfbf1">BUILD</text>
+
+    <!-- TEST -->
+    <rect x="830" y="142" width="80" height="40" rx="10" fill="#0f172a" fill-opacity="0.88" stroke="#5eead4" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;0.45;1;0.45;0.45;0.45" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="870" y="166" fill="#ccfbf1">TEST</text>
+
+    <!-- DEPLOY -->
+    <rect x="940" y="142" width="86" height="40" rx="10" fill="#0f172a" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;0.45;0.45;1;0.45;0.45" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="983" y="166" fill="#d1fae5">DEPLOY</text>
+
+    <!-- MONITOR -->
+    <rect x="1056" y="142" width="94" height="40" rx="10" fill="#0f172a" fill-opacity="0.88" stroke="#a7f3d0" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;0.45;0.45;0.45;1;0.45" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1103" y="166" fill="#ecfdf5">MONITOR</text>
+  </g>
+
+  <!-- Moving glowing pulse along the CI/CD pipeline -->
+  <circle r="5.5" fill="#99f6e4" filter="url(#neon)">
+    <animateMotion dur="4s" repeatCount="indefinite">
+      <mpath href="#track"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Small subtle label under pipeline -->
+  <text x="1150" y="205" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8" text-anchor="end">status: building • deploying • healthy</text>
+
+  <!-- Subtle bottom border highlight -->
+  <rect x="56" y="286" width="1088" height="1.5" fill="url(#pipeLine)" opacity="0.28"/>
 </svg>
