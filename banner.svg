@@ -66,8 +66,8 @@
 
   <!-- Terminal line with blinking cursor -->
   <text x="56" y="252" font-family="Consolas, monospace" font-size="13.5" fill="#5eead4">&gt;_</text>
-  <text x="80" y="252" font-family="Consolas, monospace" font-size="13.5" fill="#e2e8f0">AWS Cloud  •  Docker  •  Kubernetes  •  Terraform  •  Jenkins  •  CI/CD  •  Grafana  •  Prometheus</text>
-  <rect x="896" y="239" width="8" height="16" fill="#5eead4">
+  <text x="80" y="252" font-family="Consolas, monospace" font-size="13.5" fill="#e2e8f0">AWS Cloud  •  Terraform  •  Jenkins  •  Docker  •  Kubernetes  •  Trivy  •  Linux  •  CloudWatch</text>
+  <rect x="855" y="239" width="8" height="16" fill="#5eead4">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 

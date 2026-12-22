@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="./banner.svg" alt="Pallavi Adbale - Cloud & DevOps Animated Banner" width="100%" />
+  <img src="./banner.svg" alt="Pallavi Adbale - DevOps & Cloud Support Engineer Banner" width="100%" />
 </p>
 
 <!-- Animated Typing Headline -->
 <p align="center">
   <a href="https://github.com/pallavi-adbale">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Cloud+%26+DevOps+Engineer+(Fresher);Immediate+Joiner+%E2%80%A2+Ready+to+Contribute;Automate.+Deploy.+Monitor.+Scale.;AWS+%7C+Docker+%7C+Kubernetes+%7C+Terraform+%7C+Jenkins" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=DevOps+%26+Cloud+Support+Engineer+(Fresher);Immediate+Joiner+%E2%80%A2+B.Tech+CSE+(Jun+2026);Automate.+Deploy.+Monitor.+Scale.;AWS+%7C+Terraform+%7C+Jenkins+%7C+Docker+%7C+Kubernetes" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Interactive Action Buttons + Live Profile Views -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
+  <a href="https://www.linkedin.com/in/pallavi-adbale-6b0930325/">
     <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR_EMAIL_HERE">
+  <a href="mailto:pallaviadbale23@gmail.com">
     <img src="https://img.shields.io/badge/Email-Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=pallavi-adbale&label=PROFILE+VIEWS&color=0d9488&style=for-the-badge" alt="Profile Views" />
@@ -25,69 +25,75 @@
 ### Terminal Intro
 ```yaml
 name: Pallavi Adbale
-role: Cloud & DevOps Engineer (Fresher)
+role: DevOps & Cloud Support Engineer (Fresher)
+education: B.Tech CSE (Jun 2026) | CGPA 7.79/10
+location: Pune, Maharashtra, India
 availability: Immediate Joiner
 cloud: AWS
-containers: [Docker, Kubernetes]
-iac_and_cicd: [Terraform, Jenkins, CI/CD, Git, GitHub]
-monitoring: [Prometheus, Grafana]
-open_to: [DevOps Engineer, Cloud Engineer, Cloud Support, Build & Release]
+iac_and_cicd: [Terraform, Jenkins, Docker, Kubernetes, Trivy, Ansible]
+scripting_and_os: [Linux, Bash, Cron, Nginx, Apache, Git, GitHub]
+open_to: [DevOps Engineer, Cloud Support, Linux Administration]
 ```
 
 ---
 
-### Interactive Tech Stack
+### Technical Skills
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,githubactions,linux,git,github,prometheus,grafana,bash&perline=6" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=aws,terraform,jenkins,docker,kubernetes,ansible,linux,bash,nginx,git,github,python&perline=6" alt="Tech Stack Icons" />
   </a>
 </p>
 
 <details>
-  <summary><b>Click to expand: Detailed Skills Breakdown</b></summary>
+  <summary><b>Click to expand: Skills Breakdown</b></summary>
   <br/>
 
   | Category | Tools & Skills |
   | :--- | :--- |
-  | **Cloud** | AWS Cloud (EC2, S3, IAM, VPC, CloudWatch) |
-  | **Containers** | Docker, Kubernetes |
-  | **IaC & Automation** | Terraform, Bash / Shell Scripting |
-  | **CI/CD & VCS** | Jenkins, Git, GitHub, CI/CD Pipelines |
-  | **Monitoring** | Prometheus, Grafana |
-  | **OS & Basics** | Linux, YAML, Networking, Troubleshooting |
+  | **Cloud (AWS)** | VPC, EC2, ALB, Auto Scaling, RDS (PostgreSQL, MySQL), S3, IAM, SSM, Secrets Manager, CloudWatch, CloudTrail, CloudFront, SNS |
+  | **IaC, CI/CD & Containers** | Terraform, Jenkins, Docker, Docker Hub, Trivy, Kubernetes, Ansible |
+  | **Version Control & Scripting** | Git, GitHub (branching, PRs, conflict resolution), Bash Scripting, Cron Jobs, Python (Basics) |
+  | **Systems & Networking** | Linux (Amazon Linux 2023, Ubuntu), Nginx, Apache, Log Analysis, TCP/IP, Security Groups |
 
 </details>
 
 ---
 
-### Featured DevOps Projects *(click any card to expand!)*
+### Projects *(click any card to expand)*
 
-<details>
-  <summary><b>1. Automated CI/CD Pipeline — Jenkins + Docker + AWS</b></summary>
+<details open>
+  <summary><b>1. Three-Tier AWS Web Infrastructure with Terraform</b></summary>
   <br/>
 
-  - Built an automated pipeline to pull code, run builds, create Docker images, and deploy containers to AWS EC2.
-  - **Tools:** `Jenkins` · `Docker` · `GitHub` · `AWS EC2`
-  - **Repo:** [Add your repo link here](https://github.com/pallavi-adbale)
+  - Built a Multi-AZ 3-tier web infrastructure on AWS with isolated public and private tiers, private app servers (no public SSH), and a highly available database setup.
+  - Verified all 52 resources end-to-end, including auto scaling self-healing, about 1-minute database failover, monitoring alerts, and clean teardown.
+  - Diagnosed and fixed a post-deploy `502 Bad Gateway` issue caused by a broken server config, then rolled out the fix smoothly with an instance refresh.
+  - **Repo:** [pallavi-adbale/aws-three-tier-web-infra-iac](https://github.com/pallavi-adbale/aws-three-tier-web-infra-iac)
 </details>
 
 <details>
-  <summary><b>2. AWS Cloud Infrastructure — Terraform (IaC)</b></summary>
+  <summary><b>2. Releaseboard: Automated CI/CD Pipeline</b></summary>
   <br/>
 
-  - Automated AWS infrastructure provisioning (VPC, Subnets, Security Groups, EC2, S3) using reusable Terraform scripts.
-  - **Tools:** `Terraform` · `AWS Cloud` · `Git`
-  - **Repo:** [Add your repo link here](https://github.com/pallavi-adbale)
+  - Built a 9-stage automated pipeline covering testing, container image builds, security scanning, and multi-environment deploys (`dev`, `staging`, `prod`) with manual production approval.
+  - Hardened the runtime container image to eliminate 22 initial HIGH severity OS findings, reaching zero HIGH/CRITICAL Alpine OS findings.
+  - Verified production rollback recovery, keeping both live pods running smoothly with zero restarts.
+  - **Repo:** [pallavi-adbale/releaseboard-cicd-pipeline](https://github.com/pallavi-adbale/releaseboard-cicd-pipeline)
 </details>
 
 <details>
-  <summary><b>3. Monitoring & Observability — Prometheus + Grafana</b></summary>
+  <summary><b>3. AWS Automated Log Backup & Alerting Pipeline</b></summary>
   <br/>
 
-  - Set up real-time metrics scraping, dashboards, and health visibility for servers and containerized apps.
-  - **Tools:** `Prometheus` · `Grafana` · `Docker` · `Linux`
-  - **Repo:** [Add your repo link here](https://github.com/pallavi-adbale)
+  - Automated scheduled system log compression and secure cloud backup uploads using least-privilege access permissions.
+  - Added email notifications for backup completion alerts and static content delivery setup.
+  - **Repo:** [pallavi-adbale/aws-automated-backup-system](https://github.com/pallavi-adbale/aws-automated-backup-system)
 </details>
+
+---
+
+### Education
+- **B.Tech in Computer Science Engineering** — Rajiv Gandhi College of Engg., Chandrapur *(Jun 2026 | CGPA: 7.79 / 10)*
 
 ---
 
