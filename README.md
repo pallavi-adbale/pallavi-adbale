@@ -37,6 +37,53 @@ open_to: [DevOps Engineer, Cloud Support, Linux Administration]
 
 ---
 
+### Projects
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="https://img.shields.io/badge/01-FLAGSHIP_PROJECT-0d9488?style=flat-square" alt="01 Flagship Project" />
+      <h3>Three-Tier AWS Web Infrastructure with Terraform</h3>
+      <ul>
+        <li>Built a Multi-AZ 3-tier web infrastructure on AWS with isolated public and private tiers, private app servers (no public SSH), and a highly available database setup.</li>
+        <li>Verified all 52 resources end-to-end, including auto scaling self-healing, about 1-minute database failover, monitoring alerts, and clean teardown.</li>
+        <li>Diagnosed and fixed a post-deploy <code>502 Bad Gateway</code> issue caused by a broken server config, then rolled out the fix smoothly with an instance refresh.</li>
+      </ul>
+      <a href="https://github.com/pallavi-adbale/aws-three-tier-web-infra-iac">
+        <img src="https://img.shields.io/badge/View_Repository_%E2%86%92-0b2459?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/02-CI%2FCD_PIPELINE-0284c7?style=flat-square" alt="02 CI/CD Pipeline" />
+      <h3>Releaseboard: Automated CI/CD Pipeline</h3>
+      <ul>
+        <li>Built a 9-stage automated pipeline covering testing, container image builds, security scanning, and multi-environment deploys (<code>dev</code>, <code>staging</code>, <code>prod</code>) with manual production approval.</li>
+        <li>Hardened the runtime container image to eliminate 22 initial HIGH severity OS findings, reaching zero HIGH/CRITICAL Alpine OS findings.</li>
+        <li>Verified production rollback recovery, keeping both live pods running smoothly with zero restarts.</li>
+      </ul>
+      <a href="https://github.com/pallavi-adbale/releaseboard-cicd-pipeline">
+        <img src="https://img.shields.io/badge/View_Repository_%E2%86%92-0b2459?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/03-CLOUD_AUTOMATION-059669?style=flat-square" alt="03 Cloud Automation" />
+      <h3>AWS Automated Log Backup &amp; Alerting Pipeline</h3>
+      <ul>
+        <li>Automated scheduled system log compression and secure cloud backup uploads using least-privilege access permissions.</li>
+        <li>Added email notifications for backup completion alerts and static content delivery setup.</li>
+      </ul>
+      <br/>
+      <a href="https://github.com/pallavi-adbale/aws-automated-backup-system">
+        <img src="https://img.shields.io/badge/View_Repository_%E2%86%92-0b2459?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### Technical Skills
 <p align="center">
   <a href="https://skillicons.dev">
@@ -59,50 +106,8 @@ open_to: [DevOps Engineer, Cloud Support, Linux Administration]
 
 ---
 
-### Projects
-
-<details open>
-  <summary><b>1. Three-Tier AWS Web Infrastructure with Terraform</b></summary>
-  <br/>
-
-  - Built a Multi-AZ 3-tier web infrastructure on AWS with isolated public and private tiers, private app servers (no public SSH), and a highly available database setup.
-  - Verified all 52 resources end-to-end, including auto scaling self-healing, about 1-minute database failover, monitoring alerts, and clean teardown.
-  - Diagnosed and fixed a post-deploy `502 Bad Gateway` issue caused by a broken server config, then rolled out the fix smoothly with an instance refresh.
-  - **Repo:** [pallavi-adbale/aws-three-tier-web-infra-iac](https://github.com/pallavi-adbale/aws-three-tier-web-infra-iac)
-</details>
-
-<details>
-  <summary><b>2. Releaseboard: Automated CI/CD Pipeline</b></summary>
-  <br/>
-
-  - Built a 9-stage automated pipeline covering testing, container image builds, security scanning, and multi-environment deploys (`dev`, `staging`, `prod`) with manual production approval.
-  - Hardened the runtime container image to eliminate 22 initial HIGH severity OS findings, reaching zero HIGH/CRITICAL Alpine OS findings.
-  - Verified production rollback recovery, keeping both live pods running smoothly with zero restarts.
-  - **Repo:** [pallavi-adbale/releaseboard-cicd-pipeline](https://github.com/pallavi-adbale/releaseboard-cicd-pipeline)
-</details>
-
-<details>
-  <summary><b>3. AWS Automated Log Backup & Alerting Pipeline</b></summary>
-  <br/>
-
-  - Automated scheduled system log compression and secure cloud backup uploads using least-privilege access permissions.
-  - Added email notifications for backup completion alerts and static content delivery setup.
-  - **Repo:** [pallavi-adbale/aws-automated-backup-system](https://github.com/pallavi-adbale/aws-automated-backup-system)
-</details>
-
----
-
 ### Education
 - **B.Tech in Computer Science Engineering** — Rajiv Gandhi College of Engg., Chandrapur *(Jun 2026 | CGPA: 7.79 / 10)*
-
----
-
-### GitHub Activity & Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pallavi-adbale&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=pallavi-adbale&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
 
 ---
 
