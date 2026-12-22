@@ -104,10 +104,6 @@ open_to: [DevOps Engineer, Cloud Support, Linux Administration]
   <img height="165" src="https://streak-stats.demolab.com/?user=pallavi-adbale&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pallavi-adbale&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
-</p>
-
 ---
 
 <p align="center">
