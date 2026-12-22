@@ -59,7 +59,7 @@ open_to: [DevOps Engineer, Cloud Support, Linux Administration]
 
 ---
 
-### Projects *(click any card to expand)*
+### Projects
 
 <details open>
   <summary><b>1. Three-Tier AWS Web Infrastructure with Terraform</b></summary>
